@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-IN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lifting calculators | Ironbark Fitness (concept)</title>
+<meta name="description" content="Free lifting tools: one-rep max with a percentage table, a barbell plate loader, and a daily calorie and protein estimate. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2323FF">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jbmono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip"><div class="wrap"><span data-occ-strip><span class="occ-dot" aria-hidden="true"></span>Open 5:30 am – 11 pm · Sun 7 am – 2 pm</span><a href="trial.html">Free day pass →</a></div></div>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Ironbark Fitness, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 44" width="230" height="44"><rect x="0" y="0" width="44" height="44" fill="#0B0B0B"/><rect x="5" y="19" width="34" height="6" fill="#2323FF"/><rect x="8" y="11" width="6" height="22" fill="#fff"/><rect x="30" y="11" width="6" height="22" fill="#fff"/><path d="M17 8v6M22 6v8M27 8v6M17 30v6M22 30v8M27 30v6" stroke="#fff" stroke-width="2.2"/><text x="52" y="27" font-family="Archivo, Arial Black, sans-serif" font-size="25" font-weight="900" font-stretch="125%" fill="#0B0B0B" textLength="176" lengthAdjust="spacingAndGlyphs">IRONBARK</text><text x="53" y="40" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="700" fill="#0B0B0B" textLength="174" lengthAdjust="spacingAndGlyphs">FITNESS — SALT LAKE, KOLKATA</text></svg>
+</a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="timetable.html">Timetable</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="membership.html">Membership</a><a href="tools.html" aria-current=page>Tools</a></nav>
+  <div class="head-cta"><a class="btn btn-b" href="trial.html">Try free</a></div>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Tools</p><h1>Do the <span class="blue">maths</span>.</h1><p class="lead">Three calculators we use on the floor every day. Numbers are estimates: your coach and your body get the final say.</p></div></section>
+<section><div class="wrap"><div class="tools">
+<section class="tool"><h2>1-rep max <span class="tag">Epley + Brzycki</span></h2><div class="tool-in"><form id="orm" novalidate>
+  <div class="fields"><label class="field"><span>Weight lifted</span><input name="w" type="number" inputmode="decimal" value="100" min="1" step="0.5"></label><label class="field"><span>Reps</span><input name="r" type="number" inputmode="numeric" value="5" min="1" max="12"></label><label class="field"><span>Unit</span><select name="u"><option>kg</option><option>lb</option></select></label></div>
+  <p class="err" id="orm-err" aria-live="polite"></p><div class="result" aria-live="polite"><b id="orm-out">—</b><span id="orm-sub"></span></div><div class="pct" id="orm-pct"></div></form></div></section>
+<section class="tool"><h2>Calories <span class="tag">Mifflin-St Jeor</span></h2><div class="tool-in"><form id="tdee" novalidate>
+  <div class="fields"><label class="field"><span>Weight (kg)</span><input name="w" type="number" inputmode="decimal" value="72"></label><label class="field"><span>Height (cm)</span><input name="h" type="number" inputmode="decimal" value="172"></label><label class="field"><span>Age</span><input name="a" type="number" inputmode="numeric" value="29"></label>
+  <label class="field"><span>Sex</span><select name="sx"><option value="m">Male</option><option value="f">Female</option></select></label><label class="field" style="grid-column:span 2"><span>Activity</span><select name="act"><option value="1.2">Desk job, no training</option><option value="1.375">Train 1–3 days a week</option><option value="1.55" selected>Train 3–5 days a week</option><option value="1.725">Train 6–7 days a week</option><option value="1.9">Physical job + training</option></select></label></div>
+  <p class="err" id="td-err" aria-live="polite"></p><div class="result" aria-live="polite"><b id="td-out">—</b><span>kcal a day to maintain</span></div><div class="pct" id="td-pct"></div>
+  <p class="note">An estimate for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of eating disorders, talk to a doctor first.</p></form></div></section>
+<section class="tool wide"><h2>Plate loader <span class="tag">per side</span></h2><div class="tool-in"><form id="plates" novalidate>
+  <div class="fields"><label class="field"><span>Target weight (kg)</span><input name="t" type="number" inputmode="decimal" value="142.5" step="1.25"></label><label class="field"><span>Bar</span><select name="bar"><option value="20">20 kg men's bar</option><option value="15">15 kg women's bar</option><option value="10">10 kg technique bar</option></select></label><label class="field"><span>Collars</span><span style="display:flex;align-items:center;gap:10px;min-height:50px"><input type="checkbox" name="coll" checked style="width:24px;height:24px;accent-color:#2323FF"> <span style="font-weight:700">2.5 kg each</span></span></label><div class="field"><span>Loaded</span><b id="pl-out" style="font:900 40px/50px var(--wide);font-stretch:125%;color:var(--blue)">—</b></div></div>
+  <p class="err" id="pl-err" aria-live="polite"></p><div class="bar-viz"><svg id="pl-svg" viewBox="0 0 760 220" role="img" aria-label="Barbell with the plates for each side"></svg></div><div class="plates-list" id="pl-list" aria-live="polite"></div>
+  <p class="note">Colours follow competition plates: red 25, blue 20, yellow 15, green 10, white 5, black 2.5, silver 1.25.</p></form></div></section>
+</div></div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-big" aria-hidden="true">IRONBARK</div>
+  <div class="foot-grid">
+    <div><p class="h">Find us</p><ul><li>Street 9, Sector V, Salt Lake</li><li>Kolkata 700091</li><li>2 min walk from the metro</li></ul></div>
+    <div><p class="h">Hours</p><ul><li>Mon–Sat 5:30 am – 11 pm</li><li>Sun 7 am – 2 pm</li><li>Staffed at all times</li></ul></div>
+    <div><p class="h">Talk</p><ul><li><a href="mailto:hello@ironbarkkolkata.com">hello@ironbarkkolkata.com</a></li><li>+91 98306 41275</li><li><a href="trial.html">Book a free day pass</a></li></ul></div>
+    <div><p class="h">More</p><ul><li><a href="timetable.html">Timetable</a></li><li><a href="tools.html">1RM &amp; plate calculator</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=ironbark">Ember Codes</a>. Ironbark Fitness is not a real business; coaches, prices, classes, reviews and contact details are samples.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

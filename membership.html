@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-IN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership | Ironbark Fitness (concept)</title>
+<meta name="description" content="Membership plans from ₹1,667 a month, a plan builder with personal training and add-ons, and a full comparison. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2323FF">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jbmono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip"><div class="wrap"><span data-occ-strip><span class="occ-dot" aria-hidden="true"></span>Open 5:30 am – 11 pm · Sun 7 am – 2 pm</span><a href="trial.html">Free day pass →</a></div></div>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Ironbark Fitness, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 44" width="230" height="44"><rect x="0" y="0" width="44" height="44" fill="#0B0B0B"/><rect x="5" y="19" width="34" height="6" fill="#2323FF"/><rect x="8" y="11" width="6" height="22" fill="#fff"/><rect x="30" y="11" width="6" height="22" fill="#fff"/><path d="M17 8v6M22 6v8M27 8v6M17 30v6M22 30v8M27 30v6" stroke="#fff" stroke-width="2.2"/><text x="52" y="27" font-family="Archivo, Arial Black, sans-serif" font-size="25" font-weight="900" font-stretch="125%" fill="#0B0B0B" textLength="176" lengthAdjust="spacingAndGlyphs">IRONBARK</text><text x="53" y="40" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="700" fill="#0B0B0B" textLength="174" lengthAdjust="spacingAndGlyphs">FITNESS — SALT LAKE, KOLKATA</text></svg>
+</a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="timetable.html">Timetable</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="membership.html" aria-current=page>Membership</a><a href="tools.html">Tools</a></nav>
+  <div class="head-cta"><a class="btn btn-b" href="trial.html">Try free</a></div>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Membership</p><h1>Pay less. <span class="blue">Lift more.</span></h1><p class="lead">Four plans, no hidden fees, prices include GST. Build yours below with PT packs and add-ons, and see the real monthly cost.</p></div></section>
+<section><div class="wrap"><h2 class="sr-only">Plans</h2><div class="plans" style="margin-top:40px"><div class="plan"><h3>Monthly</h3><p class="d">Pay as you go. Cancel with a month's notice.</p><p class="price">₹2,499<small>/mo</small></p><p class="per">+ ₹999 joining fee</p><ul><li>Open gym, all hours</li><li>All classes and programmes</li><li>Free assessment</li></ul><a class="btn btn-l" href="#builder" data-pick="monthly">Build this plan</a></div><div class="plan"><h3>Quarterly</h3><p class="d">Three months to build the habit.</p><p class="price">₹6,599<small>/3 mo</small></p><p class="per">₹2,200 a month</p><ul><li>Everything in Monthly</li><li>One membership freeze</li><li>2 guest passes</li></ul><a class="btn btn-l" href="#builder" data-pick="quarterly">Build this plan</a></div><div class="plan hot"><span class="flag">Best value</span><h3>Annual</h3><p class="d">Our best price, by a distance.</p><p class="price">₹19,999<small>/yr</small></p><p class="per">₹1,667 a month · no joining fee</p><ul><li>Everything in Quarterly</li><li>4 PT sessions included</li><li>Freeze up to 60 days</li><li>Ironbark tee and shaker</li></ul><a class="btn" href="#builder" data-pick="annual">Build this plan</a></div><div class="plan"><h3>Student</h3><p class="d">For college students with a valid ID.</p><p class="price">₹1,799<small>/mo</small></p><p class="per">+ ₹999 joining fee</p><ul><li>Open gym 11 am – 5 pm</li><li>All midday classes</li><li>Free assessment</li></ul><a class="btn btn-l" href="#builder" data-pick="student">Build this plan</a></div></div>
+<div class="builder" id="builder"><form onsubmit="return false">
+  <fieldset><legend>1. Plan</legend><div class="opts"><label><input type="radio" name="plan" value="monthly"><span>Monthly<small>₹2,499 · 1 mo</small></span></label><label><input type="radio" name="plan" value="quarterly"><span>Quarterly<small>₹6,599 · 3 mo</small></span></label><label><input type="radio" name="plan" value="half"><span>Half-year<small>₹11,999 · 6 mo</small></span></label><label><input type="radio" name="plan" value="annual" checked><span>Annual<small>₹19,999 · 12 mo</small></span></label><label><input type="radio" name="plan" value="student"><span>Student<small>₹1,799 · 1 mo</small></span></label></div></fieldset>
+  <fieldset><legend>2. Add-ons</legend>
+    <div class="addon"><div><b id="pt-l">Personal training sessions</b><small>₹850 each, 60 minutes</small></div><div class="step"><button type="button" data-d="-1" aria-label="Fewer sessions">−</button><output id="pt" value="0" aria-labelledby="pt-l">0</output><button type="button" data-d="1" aria-label="More sessions">+</button></div></div>
+    <div class="addon"><label class="check"><input type="checkbox" name="locker"> Personal locker</label><small>₹300 a month</small></div>
+    <div class="addon"><label class="check"><input type="checkbox" name="towel"> Towel service</label><small>₹199 a month</small></div>
+    <div class="addon"><label class="check"><input type="checkbox" name="nutrition"> Nutrition plan</label><small>₹1,499 once, with 3 check-ins</small></div></fieldset>
+</form>
+<aside class="receipt" aria-live="polite"><h2>Your total</h2><dl id="r-lines"></dl><p class="tot" id="r-tot"></p><p class="sub" id="r-sub"></p><span class="save" id="r-save" hidden></span><a class="btn" id="r-go" href="trial.html">Start with a free day →</a></aside></div>
+<div class="sec-h" style="padding-top:0"><div><span class="tag">Compare</span><h2>Side by side.</h2></div></div>
+<div class="table-wrap" style="margin-bottom:60px"><table><thead><tr><th scope="col">Plan</th><th scope="col">Monthly</th><th scope="col">Quarterly</th><th scope="col">Annual</th><th scope="col">Student</th></tr></thead><tbody><tr><th scope="row">Open gym hours</th><td>All</td><td>All</td><td>All</td><td>11 am – 5 pm</td></tr><tr><th scope="row">Classes</th><td>All</td><td>All</td><td>All</td><td>Midday</td></tr><tr><th scope="row">Joining fee</th><td>₹999</td><td>₹999</td><td>Waived</td><td>₹999</td></tr><tr><th scope="row">Membership freeze</th><td>—</td><td>1 × 30 days</td><td>Up to 60 days</td><td>—</td></tr><tr><th scope="row">Guest passes</th><td>—</td><td>2</td><td>6</td><td>—</td></tr><tr><th scope="row">PT sessions included</th><td>—</td><td>—</td><td>4</td><td>—</td></tr></tbody></table></div>
+<div class="sec-h" style="padding-top:0"><div><span class="tag">FAQ</span><h2>Fine print, large.</h2></div></div><div class="faq"><details><summary>Can I freeze my membership?</summary><p>Quarterly members can freeze once for up to 30 days, annual members for up to 60 days in total. Tell the front desk a week ahead. Medical freezes with a doctor's note are always allowed.</p></details><details><summary>Is there a women-only time?</summary><p>Strong Women runs Monday and Wednesday at 6 pm on its own section of the floor. The whole gym is staffed by trained coaches at all times.</p></details><details><summary>I've never lifted. Is this gym too hardcore?</summary><p>No. Half our members started in Strength Foundations. 'No ego' means nobody cares what you lift, only that you lift it well.</p></details><details><summary>Do prices include GST?</summary><p>Yes, every price on this page includes 18% GST. Payment is by UPI, card or bank transfer at the front desk; this website takes no payments.</p></details><details><summary>Can I bring a friend?</summary><p>Quarterly and annual plans include guest passes. Anyone can also claim one free day pass online.</p></details></div></div></section>
+<script type="application/json" id="plans-data">{"monthly": {"name": "Monthly", "months": 1, "price": 2499}, "quarterly": {"name": "Quarterly", "months": 3, "price": 6599}, "half": {"name": "Half-year", "months": 6, "price": 11999}, "annual": {"name": "Annual", "months": 12, "price": 19999}, "student": {"name": "Student", "months": 1, "price": 1799}}</script>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-big" aria-hidden="true">IRONBARK</div>
+  <div class="foot-grid">
+    <div><p class="h">Find us</p><ul><li>Street 9, Sector V, Salt Lake</li><li>Kolkata 700091</li><li>2 min walk from the metro</li></ul></div>
+    <div><p class="h">Hours</p><ul><li>Mon–Sat 5:30 am – 11 pm</li><li>Sun 7 am – 2 pm</li><li>Staffed at all times</li></ul></div>
+    <div><p class="h">Talk</p><ul><li><a href="mailto:hello@ironbarkkolkata.com">hello@ironbarkkolkata.com</a></li><li>+91 98306 41275</li><li><a href="trial.html">Book a free day pass</a></li></ul></div>
+    <div><p class="h">More</p><ul><li><a href="timetable.html">Timetable</a></li><li><a href="tools.html">1RM &amp; plate calculator</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=ironbark">Ember Codes</a>. Ironbark Fitness is not a real business; coaches, prices, classes, reviews and contact details are samples.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

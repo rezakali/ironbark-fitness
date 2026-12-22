@@ -1,0 +1,119 @@
+{
+ "barbell.webp": {
+  "title": "Olympic barbell.jpg",
+  "creator": "Tomáš Pilík",
+  "license": "cc by-sa 3.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Olympic_barbell.jpg",
+  "query": "barbell",
+  "size": [
+   1920,
+   1043
+  ]
+ },
+ "gym-room.webp": {
+  "title": "Turner Hall Milwaukee weights room.jpg",
+  "creator": "James Steakley",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turner_Hall_Milwaukee_weights_room.jpg",
+  "query": "weight plates",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "plates-rack.webp": {
+  "title": "Weight plates in gym 20180112.jpg",
+  "creator": "Santeri Viinamäki",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Weight_plates_in_gym_20180112.jpg",
+  "query": "weight plates",
+  "size": [
+   1920,
+   1442
+  ]
+ },
+ "plate-20.webp": {
+  "title": "Light weights baby (8800474727).jpg",
+  "creator": "Fredrik Alpstedt",
+  "license": "cc by-sa 2.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Light_weights_baby_(8800474727).jpg",
+  "query": "weight plates",
+  "size": [
+   1920,
+   1793
+  ]
+ },
+ "floor.webp": {
+  "title": "Fitness & Wellness Center of Mandarin Oriental, Taipei 04 20260206.jpg",
+  "creator": "阿道",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fitness_%26_Wellness_Center_of_Mandarin_Oriental,_Taipei_04_20260206.jpg",
+  "query": "fitness center interior",
+  "size": [
+   1920,
+   1571
+  ]
+ },
+ "rope.webp": {
+  "title": "Gamla vattentornets utegym 03.jpg",
+  "creator": "Johan Jönsson (Julle)",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gamla_vattentornets_utegym_03.jpg",
+  "query": "battle ropes",
+  "size": [
+   1920,
+   1280
+  ]
+ },
+ "rust.webp": {
+  "title": "Dumbbells in a local Gym.jpg",
+  "creator": "Alvinategyeka",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dumbbells_in_a_local_Gym.jpg",
+  "query": "dumbbells",
+  "size": [
+   1920,
+   1138
+  ]
+ },
+ "dumbbells.webp": {
+  "title": "Colorful pile of dumbbells at the gym.jpg",
+  "creator": "Ser Amantio di Nicolao",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Colorful_pile_of_dumbbells_at_the_gym.jpg",
+  "query": "dumbbells",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "kettlebell.webp": {
+  "title": "Kettlebell truebalance romeike.jpg",
+  "creator": "Detlef Romeike",
+  "license": "cc by-sa 2.5",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kettlebell_truebalance_romeike.jpg",
+  "query": "kettlebell",
+  "size": [
+   1920,
+   1440
+  ]
+ }
+}

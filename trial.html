@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-IN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free day pass | Ironbark Fitness (concept)</title>
+<meta name="description" content="Claim a free day pass: open gym plus any class with space, with a pass code to show at the front desk. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2323FF">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jbmono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip"><div class="wrap"><span data-occ-strip><span class="occ-dot" aria-hidden="true"></span>Open 5:30 am – 11 pm · Sun 7 am – 2 pm</span><a href="trial.html">Free day pass →</a></div></div>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Ironbark Fitness, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 44" width="230" height="44"><rect x="0" y="0" width="44" height="44" fill="#0B0B0B"/><rect x="5" y="19" width="34" height="6" fill="#2323FF"/><rect x="8" y="11" width="6" height="22" fill="#fff"/><rect x="30" y="11" width="6" height="22" fill="#fff"/><path d="M17 8v6M22 6v8M27 8v6M17 30v6M22 30v8M27 30v6" stroke="#fff" stroke-width="2.2"/><text x="52" y="27" font-family="Archivo, Arial Black, sans-serif" font-size="25" font-weight="900" font-stretch="125%" fill="#0B0B0B" textLength="176" lengthAdjust="spacingAndGlyphs">IRONBARK</text><text x="53" y="40" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="700" fill="#0B0B0B" textLength="174" lengthAdjust="spacingAndGlyphs">FITNESS — SALT LAKE, KOLKATA</text></svg>
+</a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="timetable.html">Timetable</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="membership.html">Membership</a><a href="tools.html">Tools</a></nav>
+  <div class="head-cta"><a class="btn btn-b" href="trial.html">Try free</a></div>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Free day pass</p><h1>Day one is <span class="blue">free</span>.</h1><p class="lead">One day of open gym plus any class with space. Fill this in and you'll get a pass to show at the front desk.</p></div></section>
+<section><div class="wrap"><div class="trial">
+<div class="trial-l">
+<form id="trial" novalidate>
+  <p class="warn" id="plan-note" hidden>You came from the membership builder: plan <b></b>. We'll talk prices after your workout, not before.</p>
+  <div class="fields" style="grid-template-columns:1fr"><label class="field"><span>Name</span><input name="name" autocomplete="name" required aria-describedby="name-err"><span class="err" id="name-err"></span></label>
+  <label class="field"><span>Mobile</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-err" placeholder="10-digit number"><span class="err" id="phone-err"></span></label>
+  <label class="field"><span>Day</span><select id="t-day" name="day"></select></label><label class="field"><span>Time</span><select name="time"><option>6:00 – 8:00 am</option><option>8:00 – 11:00 am</option><option>11:00 am – 5:00 pm</option><option>5:00 – 8:00 pm</option><option>8:00 – 11:00 pm</option></select></label>
+  <label class="field"><span>Main goal</span><select name="goal"><option>Get stronger</option><option>Lose fat</option><option>Learn to box</option><option>Move without pain</option><option>Just looking</option></select></label></div>
+  <p class="warn"><b>Health note:</b> check with a doctor before training if you have a heart condition, high blood pressure, a recent injury or surgery, or are pregnant.</p>
+  <label class="check" style="margin-bottom:6px"><input type="checkbox" name="agree"> I've read the health note</label><p class="err" id="agree-err" aria-live="polite"></p>
+  <button class="btn btn-b" type="submit" style="margin-top:14px">Get my pass →</button>
+  <p style="font-size:12.5px;margin-top:16px">Concept website: nothing is sent and no pass is reserved.</p></form>
+<div class="pass" id="pass" hidden tabindex="-1"><span class="tag b">Day pass</span><h2 style="margin-top:14px">See you, <span id="p-name"></span>.</h2><p class="code" id="p-code"></p><p id="p-when" style="font-weight:700;text-transform:uppercase"></p><div class="grid" id="p-grid" aria-hidden="true"></div><p style="font-size:13px">Show this code at the front desk. Bring indoor shoes, a towel and water. On a real site this pass would also arrive by SMS; this is a concept, so nothing was sent.</p></div>
+</div>
+<div class="info"><h2>What happens</h2><ol><li>Arrive 10 minutes early and show your code.</li><li>A coach does a 15-minute movement check with you.</li><li>Join any class with space, or train in the open gym.</li><li>Ask anything. Nobody will push a contract on you.</li></ol>
+<div style="margin-top:28px;border:3px solid #34322E"><img src="assets/img/plates-rack.webp" srcset="assets/img/plates-rack-800.webp 800w, assets/img/plates-rack.webp 1400w" sizes="(max-width: 900px) 92vw, 600px" alt="Bumper plates stacked on a rack by a lifting platform" width="1400" height="1052" loading="lazy"></div></div>
+</div></div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-big" aria-hidden="true">IRONBARK</div>
+  <div class="foot-grid">
+    <div><p class="h">Find us</p><ul><li>Street 9, Sector V, Salt Lake</li><li>Kolkata 700091</li><li>2 min walk from the metro</li></ul></div>
+    <div><p class="h">Hours</p><ul><li>Mon–Sat 5:30 am – 11 pm</li><li>Sun 7 am – 2 pm</li><li>Staffed at all times</li></ul></div>
+    <div><p class="h">Talk</p><ul><li><a href="mailto:hello@ironbarkkolkata.com">hello@ironbarkkolkata.com</a></li><li>+91 98306 41275</li><li><a href="trial.html">Book a free day pass</a></li></ul></div>
+    <div><p class="h">More</p><ul><li><a href="timetable.html">Timetable</a></li><li><a href="tools.html">1RM &amp; plate calculator</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=ironbark">Ember Codes</a>. Ironbark Fitness is not a real business; coaches, prices, classes, reviews and contact details are samples.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
